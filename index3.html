@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Student Portal</title>
+  <link rel="stylesheet" href="Style3.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+  <div class="header">
+    <div class="container">
+
+      <div class="header-left">
+        <div class="profile">
+          <h1 class="student-profile">
+            <i class="fa-solid fa-user-graduate">&nbsp;&nbsp;</i> Student Profile
+          </h1>
+        </div>
+      </div>
+
+      <!-- ✅ Hamburger Button -->
+      <div id="hamburger-btn" class="hamburger">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+
+      <ul class="nav-links">
+        <li><a href="index.html" class="back-button">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#hobbies">Hobbies</a></li>
+        <li><a href="#program">Program Use</a></li>
+        <li><a href="#inquire">Inquire</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="profile-sections">
+    <section id="about">
+      <h2>About Me</h2>
+      <p style="font-size: 18px;">Hello! I'm James Marvie P. Asis a student passionate about web development and learning new technologies.</p>
+    </section>
+
+    <section id="hobbies">
+      <h2>Hobbies</h2>
+      <ul>
+        <li>Cosplay</li>
+        <li>Coding projects</li>
+        <li>Playing Video Games</li>
+        <li>Watching Anime Series</li>
+      </ul>
+    </section>
+
+    <section id="program">
+      <h2>Program Use</h2>
+      <p>I use tools like Visual Studio Code, MySQL, GitHub, Figma, and online compilers to support my learning and development process.</p>
+      <p><strong>Programming Language Used:</strong></p>
+      <ul>
+        <li>Java</li>
+        <li>Python</li>
+        <li>C#</li>
+        <li>Ilonggo</li>
+      </ul>
+    </section>
+
+    <section>
+      <h1>My Location & Music</h1>
+      <div class="media-container">
+        <!-- Map -->
+        <div class="mapouter">
+          <iframe 
+            src="https://www.google.com/maps/embed/v1/search?q=School&key=AIzaSyBFw0Qbyq9zTFTd-tUY6dZWTgaQzuU17R8" 
+            allowfullscreen 
+            loading="lazy">
+          </iframe>
+        </div>
+
+        <!-- YouTube Video -->
+        <div class="video-container">
+          <iframe 
+            src="https://www.youtube.com/embed/KvMY1uzSC1E?si=donlc5FkKCgYlA3m" 
+            title="YouTube video player" 
+            frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+    <section id="inquire">
+      <h2>Inquire</h2>
+      <form>
+        <input type="text" id="name" name="name" placeholder="Name" required><br>
+        <input type="email" id="email" name="email" placeholder="Email" required><br>
+        <textarea id="question" name="question" rows="4" placeholder="Type your question here..." required></textarea><br>
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+  </div>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <h2>Contact</h2>
+    <p>Email: jamesmarvieasis@gmail.com</p>
+    <p>Phone: 09709080638</p>
+  </footer>
+
+  <!-- ✅ Script -->
+  <script src="Script3.js"></script>
+</body>
+</html>

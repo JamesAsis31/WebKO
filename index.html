@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Portal</title>
+    <link rel="stylesheet" href="Style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+  <div class="container">
+    <div class="logo">
+      
+      Student Portal</div>
+    
+    <!-- Hamburger Button -->
+    <div id="hamburger-btn" class="hamburger">
+      <i class="fa-solid fa-bars"></i>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navlinks" class="navlinks">
+      <ul>
+        <li><a href="#Courses">Courses</a></li>
+        <li><a href="#Grades">Grades</a></li>
+        <li><a href="#Profile">Profile</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h2>Welcome, Student!</h2>
+            <p>Your learning journey starts here. Access your courses, grades, and resources easily.</p>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <a href="index4.html" style="text-decoration: none; color: inherit;">
+            <div id= "Courses" class="card">
+                <h3>📚 Courses</h3>
+                <p>Browse and manage your enrolled courses with ease.</p>
+            </div>
+            </a>
+            <div id="Grades" class="card">
+                <h3>📝 Grades</h3>
+                <p>View your academic performance anytime.</p>
+            </div>
+            <a href="index3.html" style="text-decoration: none; color: inherit;">
+            <div id="Profile" class="card" style="cursor: pointer;">
+                <h3>👤 Profile</h3>
+                <p>Update your information and personalize your account.</p>
+            </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>© 2025 Student Portal. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+<script>
+const hamburger = document.getElementById('hamburger-btn');
+const navLinks = document.getElementById('navlinks');
+hamburger.addEventListener('click', () => { navLinks.classList.toggle('active');
+hamburger.classList.toggle('active'); });
+</script>
+
+</body>
+</html>

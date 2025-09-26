@@ -1,0 +1,360 @@
+/* ------------------ Style.css (complete) ------------------ */
+
+/* General reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  overflow-x: hidden;
+  height: 100%;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #333;
+  background-color: #f8f9fa;
+  font-size: 18px;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+/* Container */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Header */
+header {
+  background: linear-gradient(130deg, #8feae2 20%, #509790 100%);
+  color: #fff;
+  padding: 20px 0;
+  position: relative;
+  z-index: 1000;
+}
+
+header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 0 20px;
+}
+
+/* Logo */
+header .logo {
+  font-size: 32px;
+  font-weight: bold;
+  text-align: left;
+  line-height: 1;
+}
+
+/* Nav (desktop default: horizontal) */
+header .navlinks {
+  display: flex;
+  align-items: center;
+}
+
+header .navlinks ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+  align-items: center;
+}
+
+header .navlinks ul li {
+  display: inline-block;
+}
+
+header .navlinks ul li a {
+  color: #ffffff;               /* desktop color */
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 20px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  transition: all 0.18s ease;
+  display: inline-block;
+}
+
+header .navlinks ul li a:hover {
+  color: #2DAA9E;
+  background: #ffffff;
+  transform: translateY(-1px);
+}
+
+/* Hamburger (default hidden on large screens) */
+.hamburger {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+  color: white;
+  margin-left: 10px;
+}
+
+.hamburger span {
+  display: block;
+  height: 4px;
+  width: 100%;
+  background: #ffffff;
+  margin: 4px 0;
+  border-radius: 3px;
+  transition: transform 0.3s ease, opacity 0.2s ease;
+  transform-origin: center;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 50px 20px;
+  background: #eaf4ff;
+}
+
+.hero h2 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 22px;
+  margin-bottom: 25px;
+}
+
+/* Features Section */
+.features {
+  display: flex;
+  justify-content: space-between;
+  margin: 60px 0;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #fff;
+  padding: 30px;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  flex: 1;
+  border: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  border: 2px solid #2DAA9E;
+  background-color: #f4f8ff;
+  transform: translateY(-5px);
+  padding: 32px;
+}
+
+.card h3 {
+  margin-bottom: 15px;
+  font-size: 26px;
+}
+
+.card p {
+  font-size: 18px;
+  color: #666;
+}
+
+/* Footer */
+footer {
+  background: #2DAA9E;
+  color: #fff;
+  text-align: center;
+  padding: 20px 0;
+  margin-top: 50px;
+  font-size: 18px;
+}
+
+/* Courses Page */
+.courses {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  margin: 60px 0;
+}
+
+.course-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  border: 2px solid transparent;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 170px;
+}
+
+.course-card:hover {
+  border: 2px solid #2DAA9E;
+  background: #f9ffff;
+  transform: translateY(-5px);
+}
+
+.course-card h3 {
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.course-card p {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 15px;
+  flex-grow: 1;
+}
+
+.btn {
+  background: #2DAA9E;
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn:hover {
+  background: #23877f;
+}
+
+/* ---------------- Responsive Rules ---------------- */
+
+/* Tablet adjustments */
+@media (max-width: 992px) {
+  .hero h2 { font-size: 36px; }
+  .hero p  { font-size: 20px; }
+  header .navlinks ul { gap: 15px; }
+}
+
+/* Mobile & small tablets */
+@media (max-width: 768px) {
+  .hamburger {
+    display: flex;
+  }
+
+  /* Adjust header layout for mobile */
+  header .container {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 16px;
+  }
+
+  header .logo {
+    font-size: 22px;
+  }
+
+  /*
+    Mobile nav becomes a slide-in panel (off-canvas) on the right.
+    The default state moves it out of view with transform.
+  */
+  .navlinks {
+    position: fixed;
+    top: 64px;                 /* adjust if your header height changes */
+    right: 16px;
+    transform: translateX(110%); /* off-screen */
+    transition: transform 0.28s ease-in-out;
+    background: #ffffff;
+    padding: 12px;
+    border-radius: 10px;
+    box-shadow: -6px 8px 24px rgba(0,0,0,0.12);
+    min-width: 220px;
+    text-align: left;
+    gap: 8px;
+    z-index: 1100;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .navlinks.active {
+    transform: translateX(0); /* slide in */
+  }
+  
+  .navlinks ul {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 0;
+    margin: 0;
+  }
+
+  /* Mobile-specific link color and hover reset */
+  header .navlinks ul li a {
+    color: #000000; /* black on mobile */
+    font-size: 18px;
+    padding: 8px 10px;
+    background: transparent;
+    border-radius: 6px;
+  }
+  header .navlinks ul li a:hover {
+  color: #ffffff;
+  background: #2DAA9E;
+  transform: translateY(-1px);
+}
+  /* Hero adjustments for mobile */
+  .hero h2 { font-size: 28px; }
+  .hero p  { font-size: 18px; }
+
+  /* Features -> stacked on mobile */
+  .features {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    width: 100%;
+    max-width: 420px;
+    margin: 12px auto;
+  }
+
+  /* Courses spacing on mobile */
+  .courses {
+    margin: 30px 0;
+    gap: 16px;
+  }
+
+  .course-card {
+    padding: 20px;
+    min-height: 150px;
+  }
+}
+
+/* Ensure desktop styles explicitly enforce white links */
+@media (min-width: 769px) {
+  header .navlinks ul li a {
+    color: #ffffff;
+  }
+}
+
+/* Accessibility focus styles */
+.navlinks a:focus,
+.hamburger:focus,
+.btn:focus {
+  outline: 3px solid rgba(45,170,158,0.28);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+/* Small visual helper to ensure body top spacing when nav fixed on mobile */
+@media (max-width: 768px) {
+  body.nav-open {
+    overflow: hidden; /* optional: disable body scroll when nav open if you add/remove this class */
+  }
+}
+
+/* ------------------ End of Style.css ------------------ */

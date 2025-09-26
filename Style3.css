@@ -1,0 +1,261 @@
+/* General Reset */
+.header {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 150px;
+}
+
+body {
+  margin: 0;
+  padding-top: 120px; 
+  background-color: #bebebe5b;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto; 
+  padding: 0 20px;
+}
+
+/* Header */
+.header {
+  background: linear-gradient(130deg, #8feae2 20%, #509790 100%);
+  color: white;
+  position: fixed;
+  top: 0;
+  left: 0%;
+  width: 100%;
+  z-index: 1000;
+  padding: 20px 0;
+  font-size: 30px;
+  box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+.header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;  
+}
+
+.student-profile {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 2.5rem;
+}
+
+/* Navigation */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links li {
+  margin: 0;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: rgb(255, 255, 255);
+  font-weight: bold;
+  font-size: 18px;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: #2DAA9E;
+  background: white;
+  transform: translateY(-1px);
+  padding: 2px 6px;
+  border-radius: 6px;
+}
+
+/* Profile Sections */
+.profile-sections {
+  background-color: white;
+  margin: auto;
+  margin-top: 20px;
+  padding: 30px;
+  width: 90%;
+  max-width: 1200px;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+section {
+  margin-top: 70px;
+  background-color: white;
+  padding: 25px;
+  margin-bottom: 25px;
+  border-radius: 15px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+section h2 {
+  margin-top: 0;
+  color: #333;
+}
+
+section ul {
+  padding-left: 20px;
+}
+
+/* Inquire Form */
+form input[type="text"],
+form input[type="email"],
+form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  box-sizing: border-box;
+  resize: none;
+}
+
+form button {
+  padding: 10px 20px;
+  background-color: #2DAA9E;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+form button:hover {
+  background-color: #248b81;
+}
+
+/* Footer */
+footer#contact {
+  background-color: #333333d6;
+  color: white;
+  padding: 40px 60px;
+  text-align: center;
+  border-top: 4px solid #2DAA9E;
+  border-radius: 20px 20px 0 0;
+  width: 100%;          /* ✅ replace 100vw with 100% */
+  margin: 0;            /* ✅ remove negative margin trick */
+  box-sizing: border-box;
+}
+
+
+/* Media Container (Map + Video) */
+.media-container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: flex-start;
+  margin: 20px 0;
+  flex-wrap: wrap;
+}
+
+.mapouter,
+.video-container {
+  flex: 1 1 100%;
+  max-width: 560px;
+  position: relative;
+  padding-bottom: 56.25%;
+  height: 0;
+}
+
+.mapouter iframe,
+.video-container iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100% !important;
+  height: 100% !important;
+  border: 0;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* Hamburger Menu */
+.hamburger {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+  color: white;
+  margin-left: 10px;
+}
+
+@media (max-width: 768px) {
+  .hamburger {
+    display: block;
+    z-index: 1100;
+  }
+  .nav-links {
+    position: absolute;
+    top: 80px;
+    right: -250px;
+    flex-direction: column;
+    background: #ffffff;
+    padding: 12px;
+    border-radius: 10px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.15);
+    transition: right 0.3s ease-in-out;
+    min-width: 160px;
+    text-align: left;
+    gap: 8px; /* ✅ tighter gap */
+  }
+  .nav-links a:hover {
+  color: #ffffff;
+  background: #2DAA9E;
+  transform: translateY(-1px);
+  padding: 2px 6px;
+  border-radius: 6px;
+}
+  .nav-links a {
+    color: #1f1f1f;
+    font-size: 18px;
+  }
+
+  .nav-links.active {
+    right: 15px;
+  }
+  footer#contact {
+    border-radius: 20px 20px 0 0;
+    padding: 30px 20px;
+    width: 100vw;   /* full screen width */
+    
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    padding-top: 100px;
+  }
+
+  .mapouter,
+  .video-container {
+    max-width: 100%;
+    padding-bottom: 65%;
+  }
+  footer#contact {
+    width: 100%;           /* ✅ no gap */
+    margin: 0;             /* ✅ remove side offset */
+    border-radius: 20px 20px 0 0;
+    padding: 30px 15px;    /* ✅ smaller padding for small screens */
+    box-sizing: border-box;
+  }
+}
+@media (max-width: 320px) {
+  footer#contact {
+    width: 100%;           /* ✅ fills screen */
+    margin: 0;             /* ✅ no side gap */
+    border-radius: 20px 20px 0 0;
+    padding: 25px 10px;    /* ✅ even tighter padding */
+    box-sizing: border-box;
+  }
+}

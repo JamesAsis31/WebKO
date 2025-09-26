@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Courses - Student Portal</title>
+  <link rel="stylesheet" href="Style4.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <div class="logo">Student Portal</div>
+
+      <!-- Hamburger -->
+      <div id="hamburger-btn" class="hamburger">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+
+      <!-- Nav -->
+      <nav id="navlinks" class="navlinks">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a>Grades</a></li>
+          <li><a href="index3.html">Profile</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <h2>📚 Your Courses</h2>
+      <p>Browse and manage all your enrolled courses.</p>
+    </div>
+  </section>
+
+  <!-- Courses Section -->
+  <section class="courses">
+    <div class="container">
+      <div class="course-card">
+        <h3>Mathematics 101</h3>
+        <p>Learn algebra, geometry, and the basics of calculus.</p>
+        <button class="btn">View Course</button>
+      </div>
+      <div class="course-card">
+        <h3>Computer Science</h3>
+        <p>Introduction to programming and algorithms.</p>
+        <button class="btn">View Course</button>
+      </div>
+      <div class="course-card">
+        <h3>Biology</h3>
+        <p>Explore life sciences and human biology.</p>
+        <button class="btn">View Course</button>
+      </div>
+      <div class="course-card">
+        <h3>History</h3>
+        <p>Discover world history and civilizations.</p>
+        <button class="btn">View Course</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>© 2025 Student Portal. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const hamburger = document.getElementById('hamburger-btn');
+    const navLinks = document.getElementById('navlinks');
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+      hamburger.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>
